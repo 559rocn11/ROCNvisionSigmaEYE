@@ -1,20 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ROCN Vision SigmaEye
 
-# Run and deploy your AI Studio app
+Open your camera, point at anything, get answers about what you're looking at.
 
-This contains everything you need to run your app locally.
+## Stack
 
-View your app in AI Studio: https://ai.studio/apps/efb53efb-ce8d-4b29-afca-1a62fda52d62
+TypeScript · Cloudflare Workers
 
-## Run Locally
+## License
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+GPL-3.0
